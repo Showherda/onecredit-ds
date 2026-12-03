@@ -35,7 +35,7 @@ The thresholds are judgements informed by lending practice (EBITDA over interest
 
 **Criteria that section 3 tests.** (1) Accurate: every figure, date, case and label matches the record. (2) Grounded: no verdicts, invented causes, outcomes or unsupported claims. (3) Complete: every warning appears. (4) Ordered: label first, fixed block order. (5) States gaps. (6) Concise: 100 to 180 words. Criteria 1 to 6 are checked by code; a second model checks what code cannot (invented claims, case roles, own advice, softened warnings, repetition, language).
 
-## 2. What you built
+## 2. What I built
 
 **Pipeline.** For each company, code computes the per-year figures, every warning and the attention label (`facts.py`). That is rendered into a facts block (`render.py`). The language model receives only that block and writes the summary (`prompts.py`, `run.py`). The model does no arithmetic and cannot change the label. Summaries are saved to `summaries/<version>.jsonl`. Checks (`check.py`) and a judge (`judge.py`) then test each summary against the same facts; `score.py` reports pass rates.
 
@@ -58,7 +58,7 @@ The thresholds are judgements informed by lending practice (EBITDA over interest
 
 **AI tools used.** I used Claude Code throughout: to explain the brief, to research methods and Malaysian reporting conventions (private notes kept outside the repository), to propose and implement the code, tests and checks, to review the summaries with me, and to help draft this document. I made the design decisions (reader, rules, thresholds, provider, split, evaluation plan) and reviewed the results. Gemini is the model inside the system.
 
-## 3. How you know whether it's good
+## 3. How I know whether it's good
 
 **Method.** Four layers, because no single one is enough.
 
@@ -120,7 +120,7 @@ Version 1 gives verdicts or causes in 43 of 50 summaries and softens warnings in
 - No real vetting team member has read these summaries. Whether they are actually useful is not measured here.
 - The thresholds and the order of severity are my judgements.
 
-## 4. What you'd do next, and how you'd keep improving it
+## 4. What I'd do next, and how I'd keep improving it
 
 **Priority order.**
 
