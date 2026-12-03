@@ -6,3 +6,6 @@ __pycache__/
 .pyrefly/
 .env
 .DS_Store
+
+# Personal research and working notes, not part of the submission
+scratchpad/
